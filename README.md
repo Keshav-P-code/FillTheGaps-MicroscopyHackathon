@@ -69,7 +69,7 @@ tests/            unit tests: leakage, mask fractions, exact row budgets, causal
 hpc/              Slurm job scripts and environment setup (University of Arizona HPC)
 reports/          experiment reports E01–E06, FREEZE, method card, data audit, run registry, protocols, tables
 figures/          methodology figure, representative results, failure cases
-docs/             two-page submission summary
+docs/             two-page submission summary (docs/FillTheGaps_Summary_2page.pdf)
 ```
 
 [`PROVENANCE.md`](PROVENANCE.md) separates the frozen method code from the scripts added afterwards for reporting.
