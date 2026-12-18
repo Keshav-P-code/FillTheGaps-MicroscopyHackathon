@@ -1,6 +1,6 @@
 # Fill the Gaps: calibrated biharmonic inpainting and morphology-guided scan-line acquisition
 
-**Microscopy Hackathon 3 · Challenge 1.2 "Fill the Gaps"** · Keshav Palanchu, Materials Science & Engineering, University of Arizona
+**Microscopy Hackathon 3 · Challenge 1.2 "Fill the Gaps"** · Keshav Palanchu, Arjun Anbazhagan, Materials Science & Engineering, University of Arizona
 
 ![Reference, 10 % adaptively placed scan lines, and reconstruction over 20 frames of a living cell](figures/hero_reconstruction.gif)
 
