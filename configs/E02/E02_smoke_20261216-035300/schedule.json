@@ -1,0 +1,85 @@
+{
+  "budgets": {
+    "0.05": {
+      "siren_global": {
+        "omega0": 5.0,
+        "steps": 450,
+        "median_psnr_valid_tune": 32.44,
+        "n": 3
+      },
+      "res_siren": {
+        "omega0": 30.0,
+        "steps": 100,
+        "median_psnr_valid_tune": 33.87,
+        "n": 3
+      },
+      "warm_siren": {
+        "omega0": 5.0,
+        "steps": 0,
+        "median_psnr_valid_tune": 33.64,
+        "n": 3,
+        "base_omega0": 5.0,
+        "base_steps": 2000
+      }
+    },
+    "0.10": {
+      "siren_global": {
+        "omega0": 10.0,
+        "steps": 300,
+        "median_psnr_valid_tune": 32.18,
+        "n": 3
+      },
+      "siren_iso": {
+        "omega0": 10.0,
+        "steps": 750,
+        "median_psnr_valid_tune": 28.81,
+        "n": 3
+      },
+      "res_siren": {
+        "omega0": 30.0,
+        "steps": 100,
+        "median_psnr_valid_tune": 34.56,
+        "n": 3
+      },
+      "warm_siren": {
+        "omega0": 10.0,
+        "steps": 100,
+        "median_psnr_valid_tune": 34.54,
+        "n": 3,
+        "base_omega0": 10.0,
+        "base_steps": 2000
+      }
+    },
+    "0.25": {
+      "siren_global": {
+        "omega0": 10.0,
+        "steps": 650,
+        "median_psnr_valid_tune": 37.76,
+        "n": 3
+      },
+      "res_siren": {
+        "omega0": 10.0,
+        "steps": 300,
+        "median_psnr_valid_tune": 35.9,
+        "n": 3
+      },
+      "warm_siren": {
+        "omega0": 10.0,
+        "steps": 50,
+        "median_psnr_valid_tune": 37.73,
+        "n": 3,
+        "base_omega0": 10.0,
+        "base_steps": 2000
+      }
+    }
+  },
+  "provisional": false,
+  "arm_tuned": "orig",
+  "chosen_on": "all tune pairs: A1_001",
+  "criterion": "median valid-region PSNR on all missing pixels over tune (pair, mask); ties (0.01 dB) -> fewer steps; then smaller \u03c90",
+  "edge_flags": [
+    "siren_global@0.05: \u03c90 at grid min 5"
+  ],
+  "frozen_at": "2026-12-16T04:14:06",
+  "note": "Written before any eval pair is fitted; eval, S2 and E01b read it unchanged."
+}

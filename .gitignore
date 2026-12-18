@@ -1,0 +1,45 @@
+# Data: not redistributed (see data/README.md)
+data/*
+!data/README.md
+*.gwy
+*.tif
+*.tiff
+*.gwy16bit.png
+
+# Run outputs and large arrays
+/results/
+hpc/logs/
+*.npz
+*.npy
+*.pt
+*.pth
+*.ckpt
+*.h5
+*.zip
+
+# Python and tooling caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+*.egg-info/
+
+# Editors and OS files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Secrets and local configuration
+.env
+.env.*
+*.pem
+*.key
+credentials*.json
+
+# AI-assistant and agent files
+CLAUDE.md
+.claude/

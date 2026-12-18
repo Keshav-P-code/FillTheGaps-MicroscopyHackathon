@@ -1,0 +1,12 @@
+# Python >= 3.9 (original runs: Python 3.11.4, scikit-image 0.26.0, torch 2.14.1 on University of Arizona HPC).
+# Verified from a clean clone: Python 3.9.6, scikit-image 0.24.0, torch 2.8.0 (CPU) -> 143/143 tests pass.
+# torch is imported by the pipeline modules; a CPU build is enough for M0, UC and P7. The E01/E02 SIREN runs used a GPU.
+numpy
+scipy
+scikit-image>=0.24
+tifffile
+pillow
+matplotlib
+pandas
+pytest
+torch

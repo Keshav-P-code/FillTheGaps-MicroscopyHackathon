@@ -1,0 +1,86 @@
+{
+  "run_id": "E01_pilot_20261215-205144",
+  "experiment": "E01",
+  "mode": "pilot",
+  "protocol": "reports/E01_PROTOCOL.md",
+  "date": "2026-12-15T20:53:04",
+  "host": "r5u31n1.puma.hpc.arizona.edu",
+  "slurm_job_id": "25064311",
+  "git": {
+    "commit": "06abec43425cff814657c492bcca8c8fc9de8024",
+    "dirty": false
+  },
+  "python": "3.11.4",
+  "torch": "2.14.1+cu126",
+  "device": "cuda",
+  "gpu": "Tesla V100S-PCIE-32GB",
+  "frames": [
+    "2020-06-04_12-26-51__0270.gwy16bit.png",
+    "2020-06-04_16-28-32__0299.gwy16bit.png",
+    "2020-06-10_05-24-04__0091.gwy16bit.png",
+    "2020-06-11_04-35-46__0258.gwy16bit.png",
+    "014.gwy (2).tiff",
+    "040.gwy (2).tiff"
+  ],
+  "budgets": [
+    0.1,
+    0.25
+  ],
+  "patterns": [
+    "regular",
+    "random"
+  ],
+  "seeds": {
+    "regular": [
+      0
+    ],
+    "random": [
+      0
+    ]
+  },
+  "methods": [
+    "nearest",
+    "linear",
+    "pchip",
+    "biharmonic",
+    "siren",
+    "siren_aniso"
+  ],
+  "n_shards": 3,
+  "siren": {
+    "width": 256,
+    "n_sine_layers": 3,
+    "hidden_omega": 30.0,
+    "omega0_candidates": [
+      10.0,
+      30.0
+    ],
+    "max_steps": 3000,
+    "eval_every": 100,
+    "lr": 0.0001,
+    "val_frac": 0.2,
+    "n_params": 132609,
+    "init_seed": 0,
+    "optimizer": "Adam",
+    "loss": "full-batch MSE on standardised measured pixels",
+    "aniso_variant": "siren_aniso: y input scaled by n_rows/H (protocol \u00a75 allowed variant)"
+  },
+  "ensemble": {
+    "enabled": false,
+    "n_frames": 10,
+    "k": 5,
+    "budgets": [
+      0.1,
+      0.25
+    ],
+    "pattern": "regular",
+    "mask_seed": 0,
+    "method": "siren"
+  },
+  "save_recon_seeds": [
+    0
+  ],
+  "scale": "raw/65535 (uint16) or raw/255 (uint8); PSNR with R=1",
+  "mask_dir": "results/E01/masks",
+  "deviations": []
+}

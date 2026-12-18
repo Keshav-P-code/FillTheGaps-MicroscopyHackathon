@@ -1,0 +1,42 @@
+{
+  "run_id": "E05_20261216-161447",
+  "experiment": "E05",
+  "phase": "o1",
+  "plan": "reports/E04_E06_PLAN.md v1 + \u00a78 v1.1",
+  "date": "2026-12-16T16:18:10",
+  "host": "r3u28n2.puma.hpc.arizona.edu",
+  "slurm_job_id": "25071870",
+  "git": {
+    "commit": "9b417af728514dc84286f5f9133dbe8a275b6c45",
+    "dirty": false
+  },
+  "ell": 20.020633703051296,
+  "m": 3,
+  "e04_run": "E04_20261216-160258",
+  "d1_run": "D1_20261216-161208",
+  "deployed_u": null,
+  "metric": "whole-frame valid-region PSNR, measured pixels at error 0",
+  "policies": [
+    {
+      "name": "P0"
+    },
+    {
+      "name": "P2"
+    },
+    {
+      "name": "PO",
+      "feature": "grad2",
+      "eps": 0.2
+    },
+    {
+      "name": "PO",
+      "feature": "bend",
+      "eps": 0.2
+    }
+  ],
+  "budgets": [
+    0.05,
+    0.1,
+    0.25
+  ]
+}

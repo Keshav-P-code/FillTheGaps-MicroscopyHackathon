@@ -1,0 +1,123 @@
+{
+  "run_id": "E02_pilot22_20261216-035300",
+  "experiment": "E02",
+  "mode": "pilot",
+  "protocol": "reports/E02_PROTOCOL.md (v2.2, \u00a711)",
+  "inputs": "orig",
+  "inputs_reason": "",
+  "schedule_from": "",
+  "date": "2026-12-16T03:57:03",
+  "host": "r7u01n1.puma.hpc.arizona.edu",
+  "slurm_job_id_prepare": "25067577",
+  "git": {
+    "commit": "3f71780558efa9db20b99b69a13f13287fa685de",
+    "dirty": false
+  },
+  "python": "3.11.4",
+  "plan": {
+    "mode": "pilot",
+    "tune_pairs": [
+      "A1_001",
+      "A1_009",
+      "A3_001",
+      "A3_067",
+      "C_001",
+      "C_011"
+    ],
+    "eval_pairs": [],
+    "chains": [
+      {
+        "session": "A3",
+        "start_P_order": 177,
+        "frames": [
+          "2020-06-11_00-34-06__0229.gwy16bit.png",
+          "2020-06-11_00-42-26__0230.gwy16bit.png",
+          "2020-06-11_00-50-46__0231.gwy16bit.png",
+          "2020-06-11_00-59-06__0232.gwy16bit.png"
+        ],
+        "overlap_with_previous": false
+      }
+    ],
+    "e01b_frames": [
+      "2020-06-04_14-15-11__0283.gwy16bit.png",
+      "2020-06-10_07-37-25__0107.gwy16bit.png",
+      "2020-06-11_16-57-27__0347.gwy16bit.png",
+      "052.gwy (2).tiff"
+    ],
+    "budgets": [
+      0.1
+    ],
+    "masks": [
+      [
+        "regular",
+        0
+      ],
+      [
+        "random",
+        0
+      ]
+    ],
+    "tune_window_end": {
+      "A1": 10,
+      "A3": 67,
+      "C": 11
+    }
+  },
+  "ckpt_every": 50,
+  "max_steps": 3000,
+  "step_candidates": [
+    50,
+    100,
+    150,
+    200,
+    250,
+    300,
+    350,
+    400,
+    450,
+    500,
+    550,
+    600,
+    650,
+    700,
+    750,
+    800,
+    850,
+    900,
+    950,
+    1000,
+    2000,
+    3000
+  ],
+  "warm_candidates": [
+    0,
+    50,
+    100,
+    150,
+    200,
+    250,
+    300,
+    350,
+    400,
+    450,
+    500,
+    1000
+  ],
+  "omega0s": [
+    5.0,
+    10.0,
+    30.0
+  ],
+  "base_steps": 2000,
+  "lr": 0.0001,
+  "gate": {
+    "a_min": 0.0,
+    "r2_min": 0.25
+  },
+  "mad_k": 3.0,
+  "res_std_floor": 0.001,
+  "valid_region": "exclude row 0 and column 0 (\u00a711.1)",
+  "deviations": [
+    "see_reports/PROGRESS.md"
+  ]
+}

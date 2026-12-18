@@ -1,0 +1,45 @@
+{
+  "P5": {
+    "feature": "grad2",
+    "eps": 0.2
+  },
+  "P7": {
+    "feature": "grad2",
+    "eps": 0.2,
+    "gamma": 0.5
+  },
+  "P6": {
+    "feature": "grad2",
+    "eps": 0.2,
+    "lam_c": 1.0
+  },
+  "P6_selected_lam_c": 0.0,
+  "m": 3,
+  "ell": 20.020633703051296,
+  "criterion": "median over (A tune segment x budget) of segment-mean dPSNR vs P0 (whole frame)",
+  "crit_P5": {
+    "P5[grad2,eps0.2]": 0.2561810874323482,
+    "P5[grad2,eps0.5]": 0.053377928466589356,
+    "P5[bend,eps0.2]": 0.2508355586646701,
+    "P5[bend,eps0.5]": 0.03155718751940206
+  },
+  "crit_P7": {
+    "P7[grad2,eps0.2,g0.5]": 1.110544718052055,
+    "P7[grad2,eps0.2,g1.0]": 0.9328564626155837
+  },
+  "crit_P6_lc1": 0.19283597624108992,
+  "pooled_A_by_budget": {
+    "P5[grad2,eps0.2]@0.05": 0.35724739736036,
+    "P5[grad2,eps0.2]@0.1": 0.30564847105873366,
+    "P5[grad2,eps0.2]@0.25": 0.2616605980168947,
+    "P7[grad2,eps0.2,g0.5]@0.05": 1.2790064059869748,
+    "P7[grad2,eps0.2,g0.5]@0.1": 1.1307496484344453,
+    "P7[grad2,eps0.2,g0.5]@0.25": 0.9977505133657846,
+    "P6[grad2,eps0.2,lc1.0]@0.05": 0.4471598627339844,
+    "P6[grad2,eps0.2,lc1.0]@0.1": 0.18234325705013857,
+    "P6[grad2,eps0.2,lc1.0]@0.25": 0.1680936752096773
+  },
+  "amendment_A1_stop": false,
+  "a1_rule": "stop adaptive development if P5 and P7 both <= +0.3 dB vs P0 at every budget in A",
+  "seconds": 115.92076873779297
+}

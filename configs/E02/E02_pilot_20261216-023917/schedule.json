@@ -1,0 +1,33 @@
+{
+  "siren_global": {
+    "omega0": 10.0,
+    "steps": 250,
+    "median_psnr_all_tune": 30.89,
+    "n": 12
+  },
+  "siren_iso": {
+    "omega0": 10.0,
+    "steps": 250,
+    "median_psnr_all_tune": 29.66,
+    "n": 12
+  },
+  "res_siren": {
+    "omega0": 10.0,
+    "steps": 250,
+    "median_psnr_all_tune": 29.68,
+    "n": 12
+  },
+  "warm_siren": {
+    "omega0": 10.0,
+    "steps": 100,
+    "median_psnr_all_tune": 31.38,
+    "n": 12,
+    "base_omega0": 10.0,
+    "base_steps": 2000
+  },
+  "provisional": true,
+  "budget": 0.1,
+  "chosen_on": "pilot tune pairs: A1_001,A1_009,A3_001,A3_067,C_001,C_011",
+  "criterion": "median PSNR on all missing pixels over tune (pair, pattern); ties (0.01 dB) -> fewer steps",
+  "note": "PROVISIONAL (pilot). Not reused by the full run."
+}

@@ -1,0 +1,129 @@
+{
+  "budgets": {
+    "0.05": {
+      "lowrank_cmp": {
+        "r": 2,
+        "W": 20,
+        "lam": 0.0,
+        "median_whole_seq_psnr": 25.26,
+        "n_units": 16
+      },
+      "lowrank_cmp_rw": {
+        "r": 2,
+        "W": 20,
+        "lam": 10.0,
+        "median_whole_seq_psnr": 25.62,
+        "n_units": 16
+      },
+      "lowrank_cmp_bih": {
+        "r": 2,
+        "W": 20,
+        "lam": 10.0,
+        "median_whole_seq_psnr": 25.62,
+        "n_units": 16,
+        "base": "lowrank_cmp_rw",
+        "note": "best of R2/R2rw on tune + biharmonic residual"
+      },
+      "biharmonic": {
+        "median_whole_seq_psnr": 29.09,
+        "n_units": 16,
+        "note": "no setting to tune"
+      },
+      "lastrow_bih": {
+        "median_whole_seq_psnr": 27.15,
+        "n_units": 16,
+        "note": "no setting to tune"
+      },
+      "lastrow_bih_shift": {
+        "median_whole_seq_psnr": 27.53,
+        "n_units": 16,
+        "note": "no setting to tune"
+      }
+    },
+    "0.10": {
+      "lowrank_cmp": {
+        "r": 2,
+        "W": 20,
+        "lam": 0.0,
+        "median_whole_seq_psnr": 24.77,
+        "n_units": 16
+      },
+      "lowrank_cmp_rw": {
+        "r": 2,
+        "W": 20,
+        "lam": 10.0,
+        "median_whole_seq_psnr": 24.77,
+        "n_units": 16
+      },
+      "lowrank_cmp_bih": {
+        "r": 2,
+        "W": 20,
+        "lam": 0.0,
+        "median_whole_seq_psnr": 24.77,
+        "n_units": 16,
+        "base": "lowrank_cmp",
+        "note": "best of R2/R2rw on tune + biharmonic residual"
+      },
+      "biharmonic": {
+        "median_whole_seq_psnr": 32.84,
+        "n_units": 16,
+        "note": "no setting to tune"
+      },
+      "lastrow_bih": {
+        "median_whole_seq_psnr": 28.77,
+        "n_units": 16,
+        "note": "no setting to tune"
+      },
+      "lastrow_bih_shift": {
+        "median_whole_seq_psnr": 29.09,
+        "n_units": 16,
+        "note": "no setting to tune"
+      }
+    },
+    "0.25": {
+      "lowrank_cmp": {
+        "r": 2,
+        "W": 8,
+        "lam": 0.0,
+        "median_whole_seq_psnr": 25.88,
+        "n_units": 16
+      },
+      "lowrank_cmp_rw": {
+        "r": 2,
+        "W": 8,
+        "lam": 10.0,
+        "median_whole_seq_psnr": 27.15,
+        "n_units": 16
+      },
+      "lowrank_cmp_bih": {
+        "r": 2,
+        "W": 8,
+        "lam": 10.0,
+        "median_whole_seq_psnr": 27.15,
+        "n_units": 16,
+        "base": "lowrank_cmp_rw",
+        "note": "best of R2/R2rw on tune + biharmonic residual"
+      },
+      "biharmonic": {
+        "median_whole_seq_psnr": 37.19,
+        "n_units": 16,
+        "note": "no setting to tune"
+      },
+      "lastrow_bih": {
+        "median_whole_seq_psnr": 30.69,
+        "n_units": 16,
+        "note": "no setting to tune"
+      },
+      "lastrow_bih_shift": {
+        "median_whole_seq_psnr": 30.66,
+        "n_units": 16,
+        "note": "no setting to tune"
+      }
+    }
+  },
+  "chosen_on": "tune segments A1_t0, A3_t0, A3_t1, C_t0",
+  "criterion": "median over (segment x mask) of whole-sequence mean valid-region PSNR; schemes pooled",
+  "frozen_at": "2026-12-16T11:36:46",
+  "slurm_job_id": "25068926",
+  "note": "Written before any eval segment is reconstructed; eval reads it unchanged."
+}

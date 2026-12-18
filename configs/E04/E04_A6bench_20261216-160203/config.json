@@ -1,0 +1,17 @@
+{
+  "run_id": "E04_A6bench_20261216-160203",
+  "experiment": "E04 A6 benchmark",
+  "plan": "reports/E04_E06_PLAN.md \u00a78 A6",
+  "date": "2026-12-16T16:02:29",
+  "host": "r4u37n1.puma.hpc.arizona.edu",
+  "slurm_job_id": "25071650",
+  "git": {
+    "commit": "648530d95375180ab179142f084e2016e14ee575",
+    "dirty": true
+  },
+  "cholmod_available": false,
+  "K": 64,
+  "worst_M1a_total_s": 3.3390085715800524,
+  "rule": "cut K to 32 and subsample random masks if > 20 s",
+  "decision": "full K = 64 everywhere"
+}

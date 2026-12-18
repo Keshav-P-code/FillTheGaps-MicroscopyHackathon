@@ -1,0 +1,105 @@
+{
+  "run_id": "E02_pilot_20261216-012227",
+  "experiment": "E02",
+  "mode": "pilot",
+  "protocol": "reports/E02_PROTOCOL.md (v2)",
+  "date": "2026-12-16T01:26:03",
+  "host": "r7u07n2.puma.hpc.arizona.edu",
+  "slurm_job_id_prepare": "25067141",
+  "git": {
+    "commit": "ff02d8465a3b8ffc4d8998a44cb1f6e15f7d2f02",
+    "dirty": false
+  },
+  "python": "3.11.4",
+  "plan": {
+    "pilot_tune_pairs": [
+      "A1_001",
+      "A1_009",
+      "A3_001",
+      "A3_067",
+      "C_001",
+      "C_011"
+    ],
+    "chain_frames": [
+      "2020-06-11_00-34-06__0229.gwy16bit.png",
+      "2020-06-11_00-42-26__0230.gwy16bit.png",
+      "2020-06-11_00-50-46__0231.gwy16bit.png",
+      "2020-06-11_00-59-06__0232.gwy16bit.png"
+    ],
+    "chain_start_P_order": 177,
+    "e01b_frames": [
+      "2020-06-04_14-15-11__0283.gwy16bit.png",
+      "2020-06-04_15-13-31__0290.gwy16bit.png",
+      "2020-06-04_16-11-52__0297.gwy16bit.png",
+      "2020-06-04_17-01-52__0303.gwy16bit.png",
+      "2020-06-04_17-51-52__0309.gwy16bit.png",
+      "2020-06-10_07-37-25__0107.gwy16bit.png",
+      "2020-06-10_13-44-05__0151.gwy16bit.png",
+      "2020-06-10_20-07-25__0197.gwy16bit.png",
+      "2020-06-11_03-04-06__0247.gwy16bit.png",
+      "2020-06-11_09-52-26__0296.gwy16bit.png",
+      "2020-06-11_16-57-27__0347.gwy16bit.png",
+      "024.gwy (2).tiff",
+      "032.gwy (2).tiff",
+      "038.gwy (2).tiff",
+      "046.gwy (2).tiff",
+      "052.gwy (2).tiff"
+    ],
+    "e01b_mini": [
+      "2020-06-04_14-15-11__0283.gwy16bit.png",
+      "2020-06-10_07-37-25__0107.gwy16bit.png",
+      "2020-06-11_16-57-27__0347.gwy16bit.png",
+      "052.gwy (2).tiff"
+    ],
+    "tune_window_end": {
+      "A1": 10,
+      "A3": 67,
+      "C": 11
+    },
+    "budget": 0.1,
+    "masks": [
+      [
+        "regular",
+        0
+      ],
+      [
+        "random",
+        0
+      ]
+    ]
+  },
+  "ckpt_every": 50,
+  "grid_steps": [
+    250,
+    500,
+    1000,
+    2000,
+    3000
+  ],
+  "warm_steps": [
+    50,
+    100,
+    250,
+    500,
+    1000
+  ],
+  "omega0s": [
+    10.0,
+    30.0
+  ],
+  "base_steps": 2000,
+  "lr": 0.0001,
+  "gate": {
+    "a_min": 0.0,
+    "r2_min": 0.25
+  },
+  "mad_k": 3.0,
+  "res_std_floor": 0.001,
+  "chain_len": 4,
+  "deviations": [
+    "pilot_chain_4frames_feff_generalised",
+    "tie_rule_0.01dB",
+    "sched_refit_on_tune_pairs_for_timing",
+    "see_reports/PROGRESS.md"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "run_id": "E06_20261216-205900",
+  "experiment": "E05",
+  "phase": "test",
+  "plan": "reports/E04_E06_PLAN.md v1 + \u00a78 v1.1",
+  "date": "2026-12-16T21:06:25",
+  "host": "r4u09n2.puma.hpc.arizona.edu",
+  "slurm_job_id": "25073822",
+  "git": {
+    "commit": "a3edba3ed74ca75a031c1f5a445bcf27d9ee1573",
+    "dirty": false
+  },
+  "ell": 20.020633703051296,
+  "m": 3,
+  "e04_run": "E04_20261216-160258",
+  "d1_run": "D1_20261216-161208",
+  "deployed_u": "UC",
+  "metric": "whole-frame valid-region PSNR, measured pixels at error 0",
+  "frozen": {
+    "e04_run": "E04_20261216-160258",
+    "e05_run": "E05_20261216-161447",
+    "d1_run": "D1_20261216-161208"
+  },
+  "policies": [
+    {
+      "name": "P0"
+    },
+    {
+      "name": "P2"
+    },
+    {
+      "name": "P7",
+      "feature": "grad2",
+      "eps": 0.2,
+      "gamma": 0.5
+    },
+    {
+      "name": "P7stale",
+      "feature": "grad2",
+      "eps": 0.2,
+      "gamma": 0.5
+    },
+    {
+      "name": "P7flip",
+      "feature": "grad2",
+      "eps": 0.2,
+      "gamma": 0.5
+    }
+  ],
+  "budgets": [
+    0.05,
+    0.1,
+    0.25
+  ],
+  "sequences": [
+    "A4",
+    "E"
+  ],
+  "n_frames": 84,
+  "seconds": 361.266952753067
+}

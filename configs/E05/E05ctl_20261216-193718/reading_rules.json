@@ -1,0 +1,8 @@
+{
+  "stale_H1": "P7 - P7stale <= 0.2 dB pooled A (dev eval) at >= 2 of 3 budgets -> 'morphology-informed static density'; tracking claimed only for scene changes, with examples",
+  "stale_H2": "P7 - P7stale > 0.2 dB with segment-bootstrap CI lower bound > 0 -> tracking claim stands (clarification: required at >= 2 of 3 budgets, mirroring the H1 rule; if neither H1 nor H2 holds the result is reported as 'mixed', with no tracking claim)",
+  "flip": "If P7 - P7flip < 0.5 dB pooled A, the gain is attributed to density shape and frame borders and the morphology claim is withdrawn (clarification: judged at >= 2 of 3 budgets, mirroring the H1 rule)",
+  "flip_inconclusive": "If the median per-frame TV distance 0.5*sum|rho_P7 - rho_flip| is < 0.15 in a session, the flip control is inconclusive for that session: no claim either way rests on it there, and no other control is swapped in (clarification: the pooled-A flip rule then uses only the conclusive A sessions; if none is conclusive it is inconclusive)",
+  "diagnostics": "tv_vs_p7 and overlap_vs_p7 are computed per frame against the P7 choice from the SAME previous reconstruction (counterfactual P7 on the control's own history), so they measure the control's difference from P7 and not trajectory divergence",
+  "primary_data": "dev eval for the reading rules; A2/D confirmation is reported alongside, not used to choose"
+}

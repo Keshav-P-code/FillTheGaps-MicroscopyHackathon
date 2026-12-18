@@ -1,0 +1,13 @@
+{
+  "run_id": "E01_rescore_validregion_20261216-035300",
+  "experiment": "E01 re-score (E02 protocol \u00a711.1 A4)",
+  "source_run": "E01_full_20261215-211702",
+  "n_recon_files": 192,
+  "note": "valid region = missing pixels excluding row 0 and column 0; recon files exist for seed 0 only (random seed 1 not saved -> stays all-pixel)",
+  "git": {
+    "commit": "3f71780558efa9db20b99b69a13f13287fa685de",
+    "dirty": false
+  },
+  "date": "2026-12-16T03:57:12",
+  "slurm_job_id": "25067580"
+}

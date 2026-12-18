@@ -1,0 +1,52 @@
+{
+  "run_id": "D1_20261216-161208",
+  "experiment": "D1",
+  "plan": "reports/E04_E06_PLAN.md \u00a72",
+  "date": "2026-12-16T16:12:48",
+  "host": "r3u27n1.puma.hpc.arizona.edu",
+  "slurm_job_id": "25071799",
+  "git": {
+    "commit": "d970b394b81fc3e5bca9e5c7baafb72aab35fee0",
+    "dirty": false
+  },
+  "sessions": [
+    "A1",
+    "A3",
+    "C"
+  ],
+  "lags": [
+    1,
+    2,
+    3
+  ],
+  "n_bins": 12,
+  "k_range": [
+    0.006666666666666667,
+    0.5
+  ],
+  "bands": [
+    [
+      0.0,
+      0.02,
+      "coarse"
+    ],
+    [
+      0.02,
+      0.08,
+      "mid"
+    ],
+    [
+      0.08,
+      1.0,
+      "fine"
+    ]
+  ],
+  "n_pairs": 1002,
+  "d1b_mask": "rowplan static 10 %",
+  "decision_rule": ">= 1 dB warp vs bih in A",
+  "d1b_A_warp_minus_bih_median": -0.34423229202775474,
+  "decision": "motion is not the limiting factor at this frame interval (oracle-flow warp does not beat per-frame biharmonic at 10 % by >= 1 dB)",
+  "motion_margin_rule": "ceil(median over A pairs of p95 |v_y| on cell), clip [2,10]",
+  "motion_margin_m": 3,
+  "elapsed_s": 39.2855339050293
+}

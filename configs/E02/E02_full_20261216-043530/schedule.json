@@ -1,0 +1,89 @@
+{
+  "budgets": {
+    "0.05": {
+      "siren_global": {
+        "omega0": 5.0,
+        "steps": 400,
+        "median_psnr_valid_tune": 27.89,
+        "n": 36
+      },
+      "res_siren": {
+        "omega0": 5.0,
+        "steps": 150,
+        "median_psnr_valid_tune": 31.3,
+        "n": 36
+      },
+      "warm_siren": {
+        "omega0": 5.0,
+        "steps": 0,
+        "median_psnr_valid_tune": 31.18,
+        "n": 36,
+        "base_omega0": 5.0,
+        "base_steps": 2000
+      }
+    },
+    "0.10": {
+      "siren_global": {
+        "omega0": 10.0,
+        "steps": 500,
+        "median_psnr_valid_tune": 31.14,
+        "n": 36
+      },
+      "siren_iso": {
+        "omega0": 5.0,
+        "steps": 450,
+        "median_psnr_valid_tune": 30.8,
+        "n": 36
+      },
+      "res_siren": {
+        "omega0": 5.0,
+        "steps": 200,
+        "median_psnr_valid_tune": 31.9,
+        "n": 36
+      },
+      "warm_siren": {
+        "omega0": 10.0,
+        "steps": 100,
+        "median_psnr_valid_tune": 31.62,
+        "n": 36,
+        "base_omega0": 10.0,
+        "base_steps": 2000
+      }
+    },
+    "0.25": {
+      "siren_global": {
+        "omega0": 10.0,
+        "steps": 500,
+        "median_psnr_valid_tune": 37.73,
+        "n": 36
+      },
+      "res_siren": {
+        "omega0": 5.0,
+        "steps": 650,
+        "median_psnr_valid_tune": 33.64,
+        "n": 36
+      },
+      "warm_siren": {
+        "omega0": 10.0,
+        "steps": 100,
+        "median_psnr_valid_tune": 36.77,
+        "n": 36,
+        "base_omega0": 10.0,
+        "base_steps": 2000
+      }
+    }
+  },
+  "provisional": false,
+  "arm_tuned": "clean",
+  "chosen_on": "all tune pairs: A1_001,A1_006,A1_007,A1_009,A3_001,A3_022,A3_047,A3_067,C_001,C_005,C_008,C_011",
+  "criterion": "median valid-region PSNR on all missing pixels over tune (pair, mask); ties (0.01 dB) -> fewer steps; then smaller \u03c90",
+  "edge_flags": [
+    "siren_global@0.05: \u03c90 at grid min 5",
+    "res_siren@0.05: \u03c90 at grid min 5",
+    "siren_iso@0.1: \u03c90 at grid min 5",
+    "res_siren@0.1: \u03c90 at grid min 5",
+    "res_siren@0.25: \u03c90 at grid min 5"
+  ],
+  "frozen_at": "2026-12-16T08:36:00",
+  "note": "Written before any eval pair is fitted; eval, S2 and E01b read it unchanged."
+}

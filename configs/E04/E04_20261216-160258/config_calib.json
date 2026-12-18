@@ -1,0 +1,64 @@
+{
+  "run_id": "E04_20261216-160258",
+  "experiment": "E04",
+  "phase": "calib",
+  "plan": "reports/E04_E06_PLAN.md v1 + \u00a78 v1.1",
+  "date": "2026-12-16T16:19:37",
+  "host": "r3u27n1.puma.hpc.arizona.edu",
+  "slurm_job_id": "25071810",
+  "git": {
+    "commit": "9b417af728514dc84286f5f9133dbe8a275b6c45",
+    "dirty": false
+  },
+  "budgets": [
+    0.05,
+    0.1,
+    0.25
+  ],
+  "schemes": [
+    "static",
+    "shifted",
+    "random"
+  ],
+  "random_seed": 0,
+  "kappas": [
+    0.025,
+    0.1
+  ],
+  "K": 64,
+  "smooth_sigma": 3.0,
+  "delta": 0.0001,
+  "predictors": [
+    "U1",
+    "U2d",
+    "U2g",
+    "U3",
+    "U4",
+    "U5b",
+    "U5g",
+    "U6b",
+    "U6g",
+    "U7",
+    "UC"
+  ],
+  "n_sub": {
+    "tune": 2000,
+    "eval": 3000,
+    "calib": 2000
+  },
+  "deviations": [
+    "U4 border gaps: the plan multiplies min(1, d/g_med) by 'that row's local U5 value'. U5 is not in intensity units, so the gradient-magnitude version U5g at the bounding row, times g_med, is used (intensity units, like the interior-gap U4).",
+    "U5b/U6b use the square root of the smoothed squared Laplacian (RMS bending) so that normalised conformal scores |e|/u have intensity-like units; rankings (Spearman, AUROC) are unchanged.",
+    "U1 variance: mean of squared unit samples (the prior mean of x is exactly 0), K = 64."
+  ],
+  "n_tasks": 54,
+  "seconds": 151.05688285827637,
+  "sequences": [
+    "A2",
+    "D"
+  ],
+  "n_frames": 101,
+  "splits_of_frames": [
+    "calibration"
+  ]
+}

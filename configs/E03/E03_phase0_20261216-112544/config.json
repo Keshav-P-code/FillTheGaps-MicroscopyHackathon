@@ -1,0 +1,175 @@
+{
+  "run_id": "E03_phase0_20261216-112544",
+  "experiment": "E03",
+  "phase": "0 (CPU only)",
+  "protocol": "reports/E03_PROTOCOL.md v2",
+  "inputs": "clean (E02 v2.2)",
+  "metric": "valid region, R=1",
+  "date": "2026-12-16T11:28:04",
+  "host": "r7u03n2.puma.hpc.arizona.edu",
+  "slurm_job_id_prepare": "25068925",
+  "git": {
+    "commit": "698117cc05cbaf0851943fefb2446bf1a3b705e7",
+    "dirty": false
+  },
+  "python": "3.11.4",
+  "segments": [
+    {
+      "segment": "A1_t0",
+      "session": "A1",
+      "role": "tune",
+      "first": 0,
+      "last": 10
+    },
+    {
+      "segment": "A3_t0",
+      "session": "A3",
+      "role": "tune",
+      "first": 0,
+      "last": 19
+    },
+    {
+      "segment": "A3_t1",
+      "session": "A3",
+      "role": "tune",
+      "first": 40,
+      "last": 59
+    },
+    {
+      "segment": "C_t0",
+      "session": "C",
+      "role": "tune",
+      "first": 0,
+      "last": 11
+    },
+    {
+      "segment": "A1_e0",
+      "session": "A1",
+      "role": "eval",
+      "first": 14,
+      "last": 42
+    },
+    {
+      "segment": "A3_e0",
+      "session": "A3",
+      "role": "eval",
+      "first": 92,
+      "last": 111
+    },
+    {
+      "segment": "A3_e1",
+      "session": "A3",
+      "role": "eval",
+      "first": 143,
+      "last": 162
+    },
+    {
+      "segment": "A3_e2",
+      "session": "A3",
+      "role": "eval",
+      "first": 163,
+      "last": 182
+    },
+    {
+      "segment": "A3_e3",
+      "session": "A3",
+      "role": "eval",
+      "first": 215,
+      "last": 234
+    },
+    {
+      "segment": "C_e0",
+      "session": "C",
+      "role": "eval",
+      "first": 20,
+      "last": 34
+    }
+  ],
+  "budgets": [
+    0.05,
+    0.1,
+    0.25
+  ],
+  "mask_sets": [
+    [
+      "static",
+      0
+    ],
+    [
+      "shifted",
+      0
+    ],
+    [
+      "random",
+      0
+    ],
+    [
+      "random",
+      1
+    ]
+  ],
+  "grids": {
+    "r": [
+      2,
+      3,
+      5
+    ],
+    "W_mult_of_s": [
+      1,
+      2
+    ],
+    "rw_lambda_mult": [
+      0.1,
+      1.0,
+      10.0
+    ]
+  },
+  "constants": {
+    "ridge0": 0.001,
+    "als_iters": 20,
+    "shift_max_px": 3
+  },
+  "golden_rank": {
+    "4": [
+      0,
+      2,
+      1,
+      3
+    ],
+    "10": [
+      0,
+      6,
+      2,
+      8,
+      4,
+      1,
+      7,
+      3,
+      9,
+      5
+    ],
+    "20": [
+      0,
+      12,
+      5,
+      17,
+      9,
+      2,
+      14,
+      7,
+      19,
+      11,
+      4,
+      16,
+      8,
+      1,
+      13,
+      6,
+      18,
+      10,
+      3,
+      15
+    ]
+  },
+  "tune_rule": "median over (segment x mask) of whole-sequence mean valid PSNR; pooled over schemes and tune segments; ties at 0.01 dB -> smaller r, then smaller W, then smaller lambda"
+}

@@ -1,0 +1,21 @@
+{
+  "run_id": "WT_20261216-193502",
+  "purpose": "walkthrough failure cases (dev only)",
+  "date": "2026-12-16T19:39:34",
+  "host": "r7u02n1.puma.hpc.arizona.edu",
+  "slurm_job_id": "25073179",
+  "git": {
+    "commit": "a390127cc8052ae714b6ee0f4ea4117a605fd33c",
+    "dirty": false
+  },
+  "e04_run": "E04_20261216-160258",
+  "e05_run": "E05_20261216-161447",
+  "loaded_files": [
+    "030.gwy (2).tiff",
+    "032.gwy (2).tiff",
+    "033.gwy (2).tiff",
+    "2020-06-11_07-14-06__0277.gwy16bit.png",
+    "2020-06-11_08-37-26__0287.gwy16bit.png",
+    "2020-06-11_08-45-46__0288.gwy16bit.png"
+  ]
+}
