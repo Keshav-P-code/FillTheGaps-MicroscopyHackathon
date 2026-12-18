@@ -130,4 +130,4 @@ No open-source license has been chosen yet, so the code is shared for review and
 
 ## Citation
 
-Palanchu, K. *Fill the Gaps: calibrated biharmonic inpainting and morphology-guided scan-line acquisition.* Microscopy Hackathon 3, Challenge 1.2, December 2026.
+Palanchu, K. Arjun, A. *Fill the Gaps: calibrated biharmonic inpainting and morphology-guided scan-line acquisition.* Microscopy Hackathon 3, Challenge 1.2, December 2026.
